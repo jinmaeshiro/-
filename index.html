@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>補助金・助成金 活用ガイド｜株式会社アイ・ティ・エス様</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;900&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Noto Sans JP',sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.85;-webkit-text-size-adjust:100%}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+  /* ── HERO ── */
+  .hero{background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 40%,#1d4ed8 100%);color:#fff;padding:44px 20px 32px;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;top:-40%;right:-20%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,.2),transparent 70%)}
+  .hero-label{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.5px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:5px 16px;border-radius:20px;margin-bottom:12px}
+  .hero h1{font-family:'Zen Kaku Gothic New',sans-serif;font-size:24px;font-weight:900;line-height:1.4;margin-bottom:4px}
+  .hero .ver{font-size:11px;opacity:.5;margin-bottom:12px}
+  .hero .client{font-size:16px;font-weight:700;opacity:.9;margin-bottom:16px}
+  .hero .badges{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+  .hero .badge{font-size:12px;font-weight:600;background:rgba(255,255,255,.1);backdrop-filter:blur(4px);padding:5px 14px;border-radius:16px;border:1px solid rgba(255,255,255,.1)}
+
+  /* ── NAV ── */
+  .nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid #e2e8f0;padding:10px 8px;display:flex;gap:5px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .nav::-webkit-scrollbar{display:none}
+  .nav button{flex-shrink:0;padding:7px 14px;border-radius:20px;font-size:13px;font-weight:700;border:none;background:#f1f5f9;color:#64748b;cursor:pointer;font-family:inherit;transition:all .2s}
+  .nav button.active{background:#1d4ed8;color:#fff;box-shadow:0 2px 8px rgba(29,78,216,.3)}
+
+  /* ── CONTENT ── */
+  .wrap{max-width:780px;margin:0 auto;padding:24px 14px 60px}
+  .tab{display:none;animation:fadeUp .3s ease}
+  .tab.on{display:block}
+
+  .sec-title{font-family:'Zen Kaku Gothic New',sans-serif;font-size:20px;font-weight:900;color:#0f172a;margin-bottom:8px;padding-bottom:10px;border-bottom:3px solid #1d4ed8}
+  .sec-desc{font-size:14px;color:#64748b;margin-bottom:20px;line-height:1.8}
+
+  /* ── ALERT ── */
+  .alert{border-radius:14px;padding:16px 18px;margin-bottom:20px;font-size:13px;line-height:1.8}
+  .alert-warn{background:#fef2f2;border:1.5px solid #fecaca;color:#991b1b}
+  .alert-info{background:#eff6ff;border:1.5px solid #bfdbfe;color:#1e40af}
+  .alert strong{font-weight:900}
+
+  /* ── CAT HEADER ── */
+  .cat{font-size:14px;font-weight:900;margin:24px 0 12px;padding:10px 14px;border-radius:12px;display:flex;align-items:center;gap:8px}
+  .cat-nat{background:#dbeafe;color:#1e40af}
+  .cat-tk{background:#d1fae5;color:#065f46}
+  .cat-ok{background:#fef3c7;color:#92400e}
+  .cat span{font-size:11px;font-weight:500;opacity:.7}
+
+  /* ── CARD ── */
+  .c{background:#fff;border-radius:14px;border:1px solid #e2e8f0;margin-bottom:12px;overflow:hidden;cursor:pointer;transition:box-shadow .2s}
+  .c.rec{border:2px solid #1d4ed8}
+  .c.open{box-shadow:0 8px 32px rgba(0,0,0,.08)}
+  .c-top{padding:16px 18px}
+  .c.rec .c-top{background:linear-gradient(135deg,#eff6ff,#f8faff)}
+  .tags{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:8px}
+  .t{display:inline-block;padding:3px 9px;border-radius:12px;font-size:10px;font-weight:700;line-height:1.3}
+  .t-rec{background:#fee2e2;color:#dc2626}.t-ok{background:#d1fae5;color:#065f46}.t-soon{background:#fef3c7;color:#92400e}.t-wait{background:#f1f5f9;color:#64748b;border:1px solid #e2e8f0}.t-new{background:#dbeafe;color:#1d4ed8}.t-ai{background:#fce7f3;color:#be185d}.t-skill{background:#ede9fe;color:#6d28d9}.t-biz{background:#d1fae5;color:#065f46}.t-eff{background:#fef3c7;color:#92400e}
+  .c-name{font-size:16px;font-weight:700;color:#0f172a;line-height:1.5;margin-bottom:6px}
+  .c-amt{font-size:19px;font-weight:900;color:#dc2626}
+  .c-tog{padding:5px 18px 7px;text-align:right;font-size:11px;color:#94a3b8}
+  .c-body{padding:0 18px 18px;display:none;animation:fadeUp .2s}
+  .c.open .c-body{display:block}
+  .dr{display:flex;gap:6px;padding:8px 0;border-bottom:1px solid #f1f5f9}
+  .dl{flex-shrink:0;width:50px;font-weight:700;color:#64748b;font-size:11px}
+  .dv{color:#1a1a2e;font-size:13px;line-height:1.7}
+  .ex{background:#f0f9ff;border-left:4px solid #1d4ed8;padding:12px 14px;border-radius:0 12px 12px 0;margin:12px 0 0;font-size:13px;line-height:1.8}
+  .ex-label{font-size:10px;font-weight:700;color:#1d4ed8;margin-bottom:4px}
+  .ex-amt{font-size:17px;font-weight:900;color:#dc2626}
+
+  /* ── TOP4 ── */
+  .top{background:#fff;border-radius:14px;margin-bottom:16px;overflow:hidden}
+  .top-h{padding:18px;display:flex;align-items:flex-start;gap:12px}
+  .top-r{font-family:'Zen Kaku Gothic New',sans-serif;font-size:36px;font-weight:900;line-height:1}
+  .top-n{font-size:16px;font-weight:700;color:#0f172a;line-height:1.4}
+  .top-s{font-size:11px;color:#64748b;margin-top:2px}
+  .top-a{font-size:18px;font-weight:900;color:#dc2626;margin-top:8px}
+  .top-w{padding:14px 18px;font-size:14px;line-height:1.85;color:#475569;border-top:1px solid #f1f5f9}
+
+  /* ── BIZ MATCH ── */
+  .biz{margin-bottom:22px}
+  .biz-h{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;cursor:pointer;transition:box-shadow .2s}
+  .biz-h:active{box-shadow:0 2px 12px rgba(0,0,0,.08)}
+  .biz-i{font-size:30px;flex-shrink:0}
+  .biz-t{font-size:16px;font-weight:900}
+  .biz-d{font-size:11px;opacity:.7;margin-top:2px}
+  .biz-list{margin-top:8px}
+  .biz-m{background:#fff;border-radius:12px;padding:14px 16px;margin-bottom:8px;border:1px solid #e2e8f0}
+  .biz-mn{font-size:14px;font-weight:700;color:#0f172a;margin-bottom:3px}
+  .biz-md{font-size:12px;color:#64748b;line-height:1.7}
+  .biz-ma{font-size:14px;font-weight:900;color:#dc2626;margin-top:4px}
+
+  /* ── DIFFICULTY ── */
+  .dg{background:#fff;border-radius:14px;padding:18px;margin-bottom:14px}
+  .dg-h{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .dg-s{font-size:22px;letter-spacing:3px}
+  .dg-l{font-size:17px;font-weight:900}
+  .dg-t{margin-left:auto;font-size:10px;font-weight:700;padding:3px 10px;border-radius:12px}
+  .di{padding:12px 14px;margin-bottom:6px;border-radius:10px}
+  .di-n{font-weight:700;color:#0f172a;font-size:14px;margin-bottom:2px}
+  .di-r{font-size:12px;color:#64748b;line-height:1.6}
+
+  /* ── PLAN ── */
+  .pl{border-radius:14px;padding:18px;margin-bottom:16px}
+  .pl-t{font-family:'Zen Kaku Gothic New',sans-serif;font-size:18px;font-weight:900;margin-bottom:14px}
+  .pi{background:rgba(255,255,255,.7);border-radius:12px;padding:14px 16px;margin-bottom:8px;display:flex;gap:12px;align-items:flex-start}
+  .pi-n{width:26px;height:26px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;flex-shrink:0}
+  .pi-p{font-size:11px;font-weight:700;color:#6d28d9;margin-bottom:2px}
+  .pi-s{font-size:14px;font-weight:700;color:#0f172a}
+  .pi-b{font-size:14px;color:#dc2626;font-weight:700;margin-top:2px}
+
+  /* ── SCHEDULE ── */
+  .tl{position:relative;padding-left:30px}
+  .tl::before{content:'';position:absolute;left:10px;top:10px;bottom:10px;width:3px;background:#e2e8f0;border-radius:2px}
+  .tl-i{position:relative;margin-bottom:26px}
+  .tl-d{position:absolute;left:-26px;top:5px;width:14px;height:14px;border-radius:50%;border:3px solid #fff}
+  .tl-p{font-size:16px;font-weight:900;margin-bottom:5px}
+  .tl-c{font-size:14px;color:#475569;line-height:2}
+
+  /* ── UTILS ── */
+  .tip{background:#eff6ff;border:2px solid #bfdbfe;border-radius:14px;padding:18px;margin-top:12px}
+  .tip-t{font-size:15px;font-weight:900;color:#1e40af;margin-bottom:8px}
+  .tip-p{font-size:13px;line-height:1.9}
+  .warn{border-radius:14px;padding:18px}
+  .warn-t{font-size:15px;font-weight:900;margin-bottom:8px}
+  .warn-l{font-size:13px;line-height:2.2;color:#475569}
+  .ft{margin-top:16px;background:#f8f9fa;border-radius:12px;padding:16px;font-size:11px;color:#94a3b8;line-height:2}
+  @media(max-width:480px){.hero h1{font-size:21px}.sec-title{font-size:18px}.c-name{font-size:15px}.c-amt{font-size:17px}}
+</style>
+</head>
+<body>
+
+<!-- ════════════════ HERO ════════════════ -->
+<header class="hero">
+  <div class="hero-label">SUBSIDY & GRANT GUIDE</div>
+  <h1>補助金・助成金<br>活用ガイド</h1>
+  <div class="ver">2026年3月3日 改訂版 v2.0</div>
+  <p class="client">株式会社アイ・ティ・エス 様</p>
+  <div class="badges">
+    <span class="badge">🏢 東京本社（杉並区）</span>
+    <span class="badge">🌺 沖縄拠点</span>
+    <span class="badge">🚗 全7事業対応</span>
+  </div>
+</header>
+
+<!-- ════════════════ NAV ════════════════ -->
+<nav class="nav" id="nav">
+  <button class="active" data-tab="list">📋 制度一覧</button>
+  <button data-tab="biz">🏢 事業別マッチ</button>
+  <button data-tab="top4">⭐ TOP4</button>
+  <button data-tab="diff">📊 難易度</button>
+  <button data-tab="plan">🗺️ 活用プラン</button>
+  <button data-tab="schedule">📅 スケジュール</button>
+</nav>
+
+<div class="wrap">
+
+<!-- ════════════════ LIST ════════════════ -->
+<div class="tab on" id="tab-list">
+  <h2 class="sec-title">📋 活用できる制度一覧</h2>
+
+  <p class="sec-desc">2026年3月時点で<strong style="color:#0f172a">申請可能・近日開始の全8件</strong>。貴社の7事業に活用できる制度を厳選しました。カードをタップで詳細表示。</p>
+
+  <!-- ── 国の制度 ── -->
+  <div class="cat cat-nat">🇯🇵 国の制度<span>（全拠点で利用可）</span></div>
+
+  <div class="c rec" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-rec">⭐ 推奨</span><span class="t t-ok">受付中</span><span class="t t-skill">スキルアップ</span><span class="t t-ai">AI研修</span></div>
+      <div class="c-name">人材開発支援助成金<br>（事業展開等リスキリング支援コース）</div>
+      <div class="c-amt">研修費の最大75％ ＋ 賃金助成960円/時</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">厚生労働省（全国対応）</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">東京本社・沖縄・全拠点</div></div>
+      <div class="dr"><div class="dl">上限</div><div class="dv">1事業所あたり年間1,000万円</div></div>
+      <div class="dr"><div class="dl">期限</div><div class="dv" style="color:#b45309;font-weight:700">令和8年度末で終了予定 ⚠️ 早めの活用推奨</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">新規事業展開やDX推進のための従業員研修費＋研修中の賃金を助成。eラーニング・オンライン研修も対象。AI活用、デジタルマーケティング、データ分析等の研修に最適。</div></div>
+      <div class="ex">
+        <div class="ex-label">💰 貴社での活用イメージ</div>
+        車両管理DX研修・AI活用研修を従業員10名に実施（費用100万円）<br>→ 経費助成75万円 ＋ 賃金助成約19万円<br>
+        <span class="ex-amt">→ 実質負担 約6万円</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="c" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-ok">受付中</span><span class="t t-skill">スキルアップ</span></div>
+      <div class="c-name">人材開発支援助成金<br>（人材育成支援コース）</div>
+      <div class="c-amt">研修費の45〜60％ ＋ 賃金助成760〜960円/時</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">厚生労働省（全国対応）</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">東京本社・沖縄・全拠点</div></div>
+      <div class="dr"><div class="dl">上限</div><div class="dv">1事業所あたり年間1,000万円</div></div>
+      <div class="dr"><div class="dl">期限</div><div class="dv">通年実施（恒常的な制度）</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">業務スキル全般の研修が対象。10時間以上のOFF-JTが要件。整備技術、安全運転管理、保険業務研修、接客スキル等に幅広く活用可。</div></div>
+      <div class="ex">
+        <div class="ex-label">💰 貴社での活用イメージ</div>
+        整備士スキルアップ研修・安全運転管理者講習（費用50万円）<br>
+        <span class="ex-amt">→ 助成額 約22〜30万円 ＋ 賃金助成</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="c" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-ok">受付中</span><span class="t t-skill">スキルアップ</span><span class="t t-ai">高度DX人材</span></div>
+      <div class="c-name">人材開発支援助成金<br>（人への投資促進コース）</div>
+      <div class="c-amt">研修費の最大75％ ＋ 賃金助成960円/時</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">厚生労働省（全国対応）</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">東京本社・沖縄・全拠点</div></div>
+      <div class="dr"><div class="dl">上限</div><div class="dv">年間2,500万円</div></div>
+      <div class="dr"><div class="dl">期限</div><div class="dv">令和8年度末まで（期間限定）</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">高度デジタル人材の育成向け。ITスキル標準レベル3・4以上の専門研修、データサイエンス、セキュリティ等が対象。DX認定等の要件あり。</div></div>
+    </div>
+  </div>
+
+  <div class="c rec" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-rec">⭐ 推奨</span><span class="t t-new">🆕 3/30受付開始</span><span class="t t-biz">ツール導入</span><span class="t t-ai">AI加点</span></div>
+      <div class="c-name">デジタル化・AI導入補助金<br>（旧：IT導入補助金）</div>
+      <div class="c-amt">最大450万円（費用の1/2〜4/5）</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">経済産業省 / 中小企業庁</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">東京本社・沖縄・全拠点</div></div>
+      <div class="dr"><div class="dl">補助率</div><div class="dv">1/2〜4/5（最低賃金近傍の事業者は4/5）</div></div>
+      <div class="dr"><div class="dl">期限</div><div class="dv" style="color:#1d4ed8;font-weight:700">2026年3月30日〜受付開始（4次締切まで予定）</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">業務効率化のためのITツール・AIツール導入費を補助。車両管理システム、予約管理クラウド、CRM、AI配車等。IT導入支援事業者と連携して申請。2026年からAI活用ツールに加点あり。</div></div>
+      <div class="ex">
+        <div class="ex-label">💰 貴社での活用イメージ</div>
+        車両管理クラウド＋顧客管理CRM導入（費用250万円）<br>
+        <span class="ex-amt">→ 補助額 125〜200万円</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="c" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-ok">受付中</span><span class="t t-biz">設備投資</span><span class="t t-eff">賃金引上げ</span></div>
+      <div class="c-name">業務改善助成金</div>
+      <div class="c-amt">最大600万円（費用の3/4〜4/5）</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">厚生労働省（全国対応）</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">東京本社・沖縄・全拠点</div></div>
+      <div class="dr"><div class="dl">補助率</div><div class="dv">3/4〜4/5（事業場規模・賃金引上げ額で変動）</div></div>
+      <div class="dr"><div class="dl">条件</div><div class="dv">事業場内最低賃金の引き上げが条件</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">生産性向上のための設備投資を支援。車両の購入、業務システム、POSレジ、自動化機器等が対象。</div></div>
+      <div class="ex">
+        <div class="ex-label">💰 貴社での活用イメージ</div>
+        レンタカー配車効率化システム＋タブレット端末導入（費用200万円）<br>
+        <span class="ex-amt">→ 補助額 最大150〜160万円</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 東京都 ── -->
+  <div class="cat cat-tk">🗼 東京都の独自制度<span>（東京本社で利用可）</span></div>
+
+  <div class="c rec" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-rec">⭐ 推奨</span><span class="t t-soon">R8年度 4月〜再開見込み</span><span class="t t-skill">DX研修</span><span class="t t-ai">生成AI</span></div>
+      <div class="c-name">DXリスキリング助成金</div>
+      <div class="c-amt">最大100万円（経費の2/3〜3/4）</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">東京しごと財団（東京都）</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">東京本社（都内中小企業）</div></div>
+      <div class="dr"><div class="dl">補助率</div><div class="dv">経費の2/3（小規模企業者は3/4）</div></div>
+      <div class="dr"><div class="dl">状況</div><div class="dv" style="color:#b45309;font-weight:700">R7年度は3月末で終了見込み。R8年度（2026年4月〜）は都議会予算審議後に再開予定。</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">DX関連の研修費を助成。生成AI・データ分析が重点領域。eラーニング・オンラインOK。3〜10時間の短期研修も対象。研修開始1ヶ月前までに申請必須。</div></div>
+      <div class="ex">
+        <div class="ex-label">💰 貴社での活用イメージ</div>
+        生成AI業務活用講座（費用30万円×3名分）<br>
+        <span class="ex-amt">→ 助成額 約60万円（実質負担 約30万円）</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 沖縄県 ── -->
+  <div class="cat cat-ok">🌺 沖縄県の独自制度<span>（沖縄拠点で利用可）</span></div>
+
+  <div class="c rec" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-rec">⭐ 推奨</span><span class="t t-soon">4〜5月公募予定</span><span class="t t-biz">DX推進</span><span class="t t-ai">AI活用</span></div>
+      <div class="c-name">沖縄DX促進支援事業補助金</div>
+      <div class="c-amt">最大1,000万円（費用の最大90％）</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">沖縄県 / ISCO</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">沖縄拠点</div></div>
+      <div class="dr"><div class="dl">補助率</div><div class="dv">3/4〜9/10（DX推進型は90%）</div></div>
+      <div class="dr"><div class="dl">条件</div><div class="dv">沖縄県内IT企業との連携が必須</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">県内IT企業と連携してDXに取り組む経費を補助。レンタカー予約管理・配車システム・顧客管理のDX化等に。</div></div>
+      <div class="ex">
+        <div class="ex-label">💰 貴社での活用イメージ</div>
+        沖縄拠点のレンタカー業務DX化（費用500万円）<br>
+        <span class="ex-amt">→ 補助額 最大450万円（自己負担 約50万円）</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="c" onclick="tog(this)">
+    <div class="c-top">
+      <div class="tags"><span class="t t-wait">公募時期 要確認</span><span class="t t-biz">ツール導入</span></div>
+      <div class="c-name">小規模事業者等 デジタル化支援事業補助金</div>
+      <div class="c-amt">ITツール導入費の補助</div>
+    </div>
+    <div class="c-tog">▼ 詳細を見る</div>
+    <div class="c-body">
+      <div class="dr"><div class="dl">管轄</div><div class="dv">沖縄県</div></div>
+      <div class="dr"><div class="dl">対象</div><div class="dv">沖縄拠点（小規模事業者の定義に該当する場合）</div></div>
+      <div class="dr"><div class="dl">内容</div><div class="dv">県内小規模事業者のデジタル化を支援。クラウドサービス・業務ソフトウェア等の導入費が対象。</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ BIZ MATCH ════════════════ -->
+<div class="tab" id="tab-biz">
+  <h2 class="sec-title">🏢 事業別マッチング</h2>
+  <p class="sec-desc">貴社の7事業それぞれに、相性の良い補助金・助成金をマッチングしました。</p>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#dbeafe;color:#1e40af">
+      <div class="biz-i">🚗</div>
+      <div><div class="biz-t">車両管理事業</div><div class="biz-d">法人向け車両管理・5,000か所の委託整備ネットワーク</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">車両管理クラウドシステム、GPSトラッキング、メンテナンス予測AIの導入に最適。全拠点の車両を一元管理。</div><div class="biz-ma">→ 最大450万円</div></div>
+      <div class="biz-m"><div class="biz-mn">リスキリング支援コース</div><div class="biz-md">管理担当者向けのIT研修・データ活用研修。車両管理DXに必要なスキルを習得。</div><div class="biz-ma">→ 研修費の75%助成</div></div>
+    </div>
+  </div>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#fef3c7;color:#92400e">
+      <div class="biz-i">🔑</div>
+      <div><div class="biz-t">レンタカー事業</div><div class="biz-d">スマイルレンタカー / 中長期レンタル / 成田空港サービス</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ 沖縄DX促進支援補助金（4〜5月公募）</div><div class="biz-md">沖縄拠点の予約・配車・精算システムのDX化。県内IT企業と連携し補助率最大90%。</div><div class="biz-ma">→ 最大1,000万円（費用の90%）</div></div>
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">予約管理クラウド、無人貸出システム、料金自動計算ツール等。全拠点共通で活用可。</div><div class="biz-ma">→ 最大450万円</div></div>
+      <div class="biz-m"><div class="biz-mn">業務改善助成金</div><div class="biz-md">拠点の設備投資（セルフチェックイン端末、キーボックス等）に。賃金引上げが条件。</div><div class="biz-ma">→ 最大600万円</div></div>
+    </div>
+  </div>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#d1fae5;color:#065f46">
+      <div class="biz-i">📋</div>
+      <div><div class="biz-t">カーリース事業</div><div class="biz-d">スマイルカーリース / ファイナンス・メンテ・リースバック</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">リース契約管理システム、顧客CRM、与信管理ツール、電子契約サービスの導入に。</div><div class="biz-ma">→ 最大450万円</div></div>
+      <div class="biz-m"><div class="biz-mn">人材育成支援コース</div><div class="biz-md">営業担当者のコンサルティングスキル研修、リース審査スキル向上研修に。</div><div class="biz-ma">→ 研修費の45〜60%助成</div></div>
+    </div>
+  </div>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#ede9fe;color:#5b21b6">
+      <div class="biz-i">♿</div>
+      <div><div class="biz-t">福祉車両事業</div><div class="biz-d">全国の医療法人・社会福祉法人への車両提供</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">福祉車両の在庫・配車管理システム、法人向け専用ポータル構築に。</div><div class="biz-ma">→ 最大450万円</div></div>
+      <div class="biz-m"><div class="biz-mn">リスキリング支援コース</div><div class="biz-md">福祉車両の専門知識研修、介護・福祉分野の営業スキル向上研修に。</div><div class="biz-ma">→ 研修費の75%助成</div></div>
+    </div>
+  </div>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#fce7f3;color:#9d174d">
+      <div class="biz-i">🚕</div>
+      <div><div class="biz-t">タクシー事業</div><div class="biz-d">中古タクシー車両販売・架装・メーター取付・特殊装備</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">タクシー架装の見積もりシステム、受注管理、在庫管理ツール等の導入に。</div><div class="biz-ma">→ 最大450万円</div></div>
+      <div class="biz-m"><div class="biz-mn">人材育成支援コース</div><div class="biz-md">タクシー架装技術研修、メーター取付技術研修、安全基準に関する研修に。</div><div class="biz-ma">→ 研修費の45〜60%助成</div></div>
+    </div>
+  </div>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#fee2e2;color:#991b1b">
+      <div class="biz-i">🛡️</div>
+      <div><div class="biz-t">各種保険事業</div><div class="biz-d">損保ジャパン・あいおいニッセイ・東京海上等</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">保険提案AIツール、顧客管理CRM、契約管理・更新通知の自動化システム導入に。</div><div class="biz-ma">→ 最大450万円</div></div>
+      <div class="biz-m"><div class="biz-mn">DXリスキリング助成金（東京都・R8年度〜）</div><div class="biz-md">保険営業のデジタル化研修、オンライン提案スキル研修。短期間でOK。</div><div class="biz-ma">→ 最大100万円</div></div>
+    </div>
+  </div>
+
+  <div class="biz">
+    <div class="biz-h" style="background:#f1f5f9;color:#475569">
+      <div class="biz-i">📦</div>
+      <div><div class="biz-t">トランクルーム事業</div><div class="biz-d">スペース管理・顧客管理</div></div>
+    </div>
+    <div class="biz-list">
+      <div class="biz-m"><div class="biz-mn">⭐ デジタル化・AI導入補助金（3/30〜）</div><div class="biz-md">入退室管理IoTシステム、予約・決済の自動化、在庫空室管理ダッシュボード等。</div><div class="biz-ma">→ 最大450万円</div></div>
+    </div>
+  </div>
+
+  <div class="tip">
+    <div class="tip-t">💡 複数事業を展開する貴社の強み</div>
+    <p class="tip-p">
+      <strong style="color:#1e40af">異なる事業・異なる経費であれば、複数の制度を同時に活用可能</strong>です。例えば「従業員研修」は人材開発支援助成金で、「車両管理システム」はデジタル化・AI導入補助金で、「沖縄拠点のDX」は沖縄DX補助金で — と事業ごとに最適な制度を使い分けることで、助成総額を最大化できます。<br><br>
+      ※同一の事業・経費に複数の補助金を重複利用することはできません。
+    </p>
+  </div>
+</div>
+
+<!-- ════════════════ TOP4 ════════════════ -->
+<div class="tab" id="tab-top4">
+  <h2 class="sec-title">⭐ 貴社へのおすすめ TOP4</h2>
+
+  <div class="top" style="border:2.5px solid #dc2626">
+    <div class="top-h" style="background:#fef2f2">
+      <span class="top-r" style="color:#dc2626">1</span>
+      <div><div class="top-n">デジタル化・AI導入補助金</div><div class="top-s">全拠点OK ｜ 3月30日受付開始 🆕</div><div class="top-a">最大450万円（費用の1/2〜4/5）</div></div>
+    </div>
+    <div class="top-w">貴社の<strong style="color:#dc2626">全7事業で活用可能</strong>。車両管理・レンタカー予約・リース契約管理・顧客CRM等のITツール導入に最適。2026年からAI活用ツールに加点あり。IT導入支援事業者がサポートしてくれるため手続き負担も軽い。</div>
+  </div>
+
+  <div class="top" style="border:2.5px solid #1d4ed8">
+    <div class="top-h" style="background:#eff6ff">
+      <span class="top-r" style="color:#1d4ed8">2</span>
+      <div><div class="top-n">人材開発支援助成金（リスキリング支援コース）</div><div class="top-s">全拠点OK ｜ 受付中</div><div class="top-a">研修費の最大75％ ＋ 賃金助成</div></div>
+    </div>
+    <div class="top-w">AI活用・DX研修で<strong style="color:#1d4ed8">実質負担を数%に抑えられる</strong>高い助成率。eラーニング・オンラインもOK。全拠点の従業員に横断的に適用可能。<strong style="color:#dc2626">令和8年度で終了予定</strong>のため今がラストチャンス。</div>
+  </div>
+
+  <div class="top" style="border:2.5px solid #b45309">
+    <div class="top-h" style="background:#fffbeb">
+      <span class="top-r" style="color:#b45309">3</span>
+      <div><div class="top-n">沖縄DX促進支援事業補助金</div><div class="top-s">沖縄拠点 ｜ 4〜5月公募予定</div><div class="top-a">最大1,000万円（費用の最大90％）</div></div>
+    </div>
+    <div class="top-w"><strong style="color:#b45309">補助率90%は全国トップクラス</strong>。沖縄拠点のレンタカー予約・配車システムのDX化に。県内IT企業との連携が条件だが、自己負担を大幅に抑えられる。</div>
+  </div>
+
+  <div class="top" style="border:2.5px solid #065f46">
+    <div class="top-h" style="background:#ecfdf5">
+      <span class="top-r" style="color:#065f46">4</span>
+      <div><div class="top-n">DXリスキリング助成金（東京都）</div><div class="top-s">東京本社 ｜ R8年度 4月〜再開見込み</div><div class="top-a">最大100万円（経費の2/3〜3/4）</div></div>
+    </div>
+    <div class="top-w">短時間研修（3〜10時間）でOKなので<strong style="color:#065f46">最も取り組みやすい制度</strong>。生成AI活用講座やデータ分析研修が重点領域。まず1件実績を作り、助成金活用の流れを社内に定着させるのに最適。</div>
+  </div>
+</div>
+
+<!-- ════════════════ DIFFICULTY ════════════════ -->
+<div class="tab" id="tab-diff">
+  <h2 class="sec-title">📊 申請の難易度</h2>
+  <p class="sec-desc">★が少ない制度から段階的に着手するのがおすすめです。</p>
+
+  <div class="dg" style="border:1.5px solid #a7f3d0">
+    <div class="dg-h"><span class="dg-s">★☆☆</span><span class="dg-l" style="color:#065f46">やさしい</span><span class="dg-t" style="background:#d1fae5;color:#065f46;border:1px solid #a7f3d0">まずはここから</span></div>
+    <div class="di" style="background:#ecfdf5"><div class="di-n">🗼 DXリスキリング助成金（東京都）</div><div class="di-r">短時間研修でOK。書類少。eラーニングでも申請可能。R8年度開始後すぐ動けるよう今から研修先を選定。</div></div>
+  </div>
+
+  <div class="dg" style="border:1.5px solid #fde68a">
+    <div class="dg-h"><span class="dg-s">★★☆</span><span class="dg-l" style="color:#92400e">ふつう</span><span class="dg-t" style="background:#fef3c7;color:#92400e;border:1px solid #fde68a">助成額が大きい</span></div>
+    <div class="di" style="background:#fffbeb"><div class="di-n">🇯🇵 人材育成支援コース</div><div class="di-r">10時間以上の研修が要件。訓練計画届の事前提出が必要。</div></div>
+    <div class="di" style="background:#fffbeb"><div class="di-n">🇯🇵 リスキリング支援コース ⭐</div><div class="di-r">助成率75%と高い。事業展開計画の説明が必要。2025年度から手続き簡素化済み。</div></div>
+    <div class="di" style="background:#fffbeb"><div class="di-n">🇯🇵 デジタル化・AI導入補助金 ⭐</div><div class="di-r">IT導入支援事業者がサポート。事業者と組めばハードルは下がる。</div></div>
+    <div class="di" style="background:#fffbeb"><div class="di-n">🇯🇵 業務改善助成金</div><div class="di-r">賃金引上げが条件。設備投資と賃上げ両方の計画が必要。</div></div>
+  </div>
+
+  <div class="dg" style="border:1.5px solid #fecaca">
+    <div class="dg-h"><span class="dg-s">★★★</span><span class="dg-l" style="color:#dc2626">やや難しい</span><span class="dg-t" style="background:#fee2e2;color:#dc2626;border:1px solid #fecaca">専門家に依頼推奨</span></div>
+    <div class="di" style="background:#fef2f2"><div class="di-n">🇯🇵 人への投資促進コース</div><div class="di-r">DX認定等の事前要件あり。高度デジタル人材の定義が厳しめ。</div></div>
+    <div class="di" style="background:#fef2f2"><div class="di-n">🌺 沖縄DX促進支援補助金 ⭐</div><div class="di-r">県内IT企業との連携必須。事業計画書の審査あり。ただし補助率90%は極めて魅力的。</div></div>
+    <div class="di" style="background:#fef2f2"><div class="di-n">🌺 小規模デジタル化支援</div><div class="di-r">公募時期が限定的。小規模事業者の定義に該当するか要確認。</div></div>
+  </div>
+</div>
+
+<!-- ════════════════ PLAN ════════════════ -->
+<div class="tab" id="tab-plan">
+  <h2 class="sec-title">🗺️ 拠点別 活用プラン</h2>
+  <p class="sec-desc">「人材研修」と「ツール・設備導入」を分けて別制度で申請するのが最大化のコツです。</p>
+
+  <div class="pl" style="background:#ecfdf5;border:2.5px solid #6ee7b7">
+    <div class="pl-t" style="color:#065f46">🏢 東京本社（杉並区）の活用プラン</div>
+    <div class="pi"><div class="pi-n" style="background:#10b981">1</div><div><div class="pi-p">📚 全社員向け AI・DX研修</div><div class="pi-s">人材開発支援助成金（リスキリング支援）</div><div class="pi-b">→ 研修費の75% ＋ 賃金助成</div></div></div>
+    <div class="pi"><div class="pi-n" style="background:#10b981">2</div><div><div class="pi-p">📚 短期DX研修（生成AI活用等）</div><div class="pi-s">DXリスキリング助成金（東京都・R8年度〜）</div><div class="pi-b">→ 最大100万円</div></div></div>
+    <div class="pi"><div class="pi-n" style="background:#10b981">3</div><div><div class="pi-p">⚙️ 車両管理・CRM・業務システム導入</div><div class="pi-s">デジタル化・AI導入補助金（3/30〜）</div><div class="pi-b">→ 最大450万円</div></div></div>
+    <div class="pi"><div class="pi-n" style="background:#10b981">4</div><div><div class="pi-p">⚙️ 拠点設備・効率化機器の導入</div><div class="pi-s">業務改善助成金</div><div class="pi-b">→ 最大600万円</div></div></div>
+  </div>
+
+  <div class="pl" style="background:#fffbeb;border:2.5px solid #fbbf24">
+    <div class="pl-t" style="color:#92400e">🌺 沖縄拠点の活用プラン</div>
+    <div class="pi"><div class="pi-n" style="background:#f59e0b">1</div><div><div class="pi-p">📚 従業員AI・DX研修</div><div class="pi-s">人材開発支援助成金（リスキリング支援）</div><div class="pi-b">→ 研修費の75% ＋ 賃金助成</div></div></div>
+    <div class="pi"><div class="pi-n" style="background:#f59e0b">2</div><div><div class="pi-p">⚙️ レンタカー業務の全面DX化</div><div class="pi-s">沖縄DX促進支援事業補助金（4〜5月公募）</div><div class="pi-b">→ 最大1,000万円（補助率90%）</div></div></div>
+  </div>
+
+  <div class="alert alert-info">
+    💡 <strong>東京＋沖縄の合計活用見込み</strong>：研修系（最大約1,100万円）＋ ツール導入系（最大約1,450万円）＝ <strong style="font-size:16px">最大約2,550万円</strong>の助成が見込めます。<br>
+    ※各制度の条件を満たした場合の理論最大値。重複利用不可のため実際の金額は個別に確認が必要です。
+  </div>
+
+  <div class="warn" style="background:#fef2f2;border:2px solid #fecaca">
+    <div class="warn-t" style="color:#dc2626">⚠️ 注意事項</div>
+    <div class="warn-l">
+      ・ <strong style="color:#dc2626">同じ事業・経費への補助金の重複利用は不可</strong><br>
+      ・ <strong style="color:#dc2626">ほとんどの制度は事業開始の1ヶ月前までに申請が必要</strong><br>
+      ・ <strong style="color:#dc2626">リスキリング支援コースは令和8年度末で終了予定</strong><br>
+      ・ 東京都の助成金は都内中小企業が対象（杉並区本社の登記で申請）<br>
+      ・ 沖縄DX補助金は県内IT企業との連携が必須<br>
+      ・ GビズID（デジタル庁）は取得に数週間かかるため早めに準備を
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════ SCHEDULE ════════════════ -->
+<div class="tab" id="tab-schedule">
+  <h2 class="sec-title">📅 推奨スケジュール</h2>
+
+  <div class="tl">
+    <div class="tl-i">
+      <div class="tl-d" style="background:#dc2626;box-shadow:0 0 0 4px rgba(220,38,38,.15)"></div>
+      <div class="tl-p" style="color:#dc2626">2026年3月（今月）🔥</div>
+      <div class="tl-c">
+        ・ 活用する制度の最終選定<br>
+        ・ GビズIDの取得申請（まだの場合）<br>
+        ・ IT導入支援事業者の選定・相談開始<br>
+        ・ <strong style="color:#dc2626">3/30 デジタル化・AI導入補助金 受付開始</strong>
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-d" style="background:#1d4ed8;box-shadow:0 0 0 4px rgba(29,78,216,.15)"></div>
+      <div class="tl-p" style="color:#1d4ed8">2026年4〜5月</div>
+      <div class="tl-c">
+        ・ 訓練計画・ツール導入計画の策定<br>
+        ・ 各種申請書類の作成・提出<br>
+        ・ 東京都R8年度 DXリスキリング助成金 再開見込み<br>
+        ・ 沖縄DX促進支援補助金 公募開始
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-d" style="background:#10b981;box-shadow:0 0 0 4px rgba(16,185,129,.15)"></div>
+      <div class="tl-p" style="color:#10b981">2026年6〜9月</div>
+      <div class="tl-c">
+        ・ 交付決定後、研修の実施<br>
+        ・ ITツール・業務システムの導入・運用開始<br>
+        ・ 追加申請（上限額に達するまで複数回申請可能）
+      </div>
+    </div>
+    <div class="tl-i">
+      <div class="tl-d" style="background:#8b5cf6;box-shadow:0 0 0 4px rgba(139,92,246,.15)"></div>
+      <div class="tl-p" style="color:#8b5cf6">2026年10月〜</div>
+      <div class="tl-c">
+        ・ 実績報告書の提出<br>
+        ・ 助成金・補助金の受給<br>
+        ・ 次年度の計画策定
+      </div>
+    </div>
+  </div>
+
+  <div class="ft">
+    ※ 本資料は2026年3月3日時点の公開情報に基づいて作成しています<br>
+    ※ 東京都の事業内／事業外スキルアップ助成金はR7年度受付終了済み（R8年度は都議会予算審議後）<br>
+    ※ 各制度の詳細・最新情報は公式サイトおよび管轄機関にてご確認ください<br>
+    ※ 助成金額は中小企業の場合の目安です
+  </div>
+</div>
+
+</div><!-- /wrap -->
+
+<script>
+document.querySelectorAll('.nav button').forEach(b=>{
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+    this.classList.add('active');
+    document.getElementById('tab-'+this.dataset.tab).classList.add('on');
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+});
+function tog(el){
+  el.classList.toggle('open');
+  var t=el.querySelector('.c-tog');
+  t.textContent=el.classList.contains('open')?'▲ 閉じる':'▼ 詳細を見る';
+}
+</script>
+</body>
+</html>
